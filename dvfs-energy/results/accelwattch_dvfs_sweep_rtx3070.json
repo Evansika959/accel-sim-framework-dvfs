@@ -1,0 +1,114 @@
+{
+  "dram_mhz": 3500.5,
+  "clocks_mhz": [
+    1400,
+    1132,
+    900,
+    700,
+    500,
+    300
+  ],
+  "config": "SM86_RTX3070 timing + GV100 AccelWattch XML (SASS SIM)",
+  "results": {
+    "compute": [
+      {
+        "clock_mhz": 1400,
+        "achieved_mhz": 1400.0,
+        "power_w": 80.2661,
+        "cycles": 9101,
+        "time_us": 6.5007142857142854,
+        "energy_mj": 0.5217869829285713
+      },
+      {
+        "clock_mhz": 1132,
+        "achieved_mhz": 1132.0,
+        "power_w": 76.7183,
+        "cycles": 9083,
+        "time_us": 8.023851590106007,
+        "energy_mj": 0.6155762534452296
+      },
+      {
+        "clock_mhz": 900,
+        "achieved_mhz": 900.0,
+        "power_w": 73.6461,
+        "cycles": 9066,
+        "time_us": 10.073333333333334,
+        "energy_mj": 0.7418617140000001
+      },
+      {
+        "clock_mhz": 700,
+        "achieved_mhz": 700.0,
+        "power_w": 70.9959,
+        "cycles": 9058,
+        "time_us": 12.94,
+        "energy_mj": 0.9186869460000001
+      },
+      {
+        "clock_mhz": 500,
+        "achieved_mhz": 500.0,
+        "power_w": 68.3473,
+        "cycles": 9049,
+        "time_us": 18.098,
+        "energy_mj": 1.2369494354
+      },
+      {
+        "clock_mhz": 300,
+        "achieved_mhz": 300.0,
+        "power_w": 65.6961,
+        "cycles": 9048,
+        "time_us": 30.16,
+        "energy_mj": 1.981394376
+      }
+    ],
+    "memory": [
+      {
+        "clock_mhz": 1400,
+        "achieved_mhz": 1400.0,
+        "power_w": 107.243,
+        "cycles": 18045,
+        "time_us": 12.889285714285714,
+        "energy_mj": 1.382285667857143
+      },
+      {
+        "clock_mhz": 1132,
+        "achieved_mhz": 1132.0,
+        "power_w": 105.67,
+        "cycles": 15292,
+        "time_us": 13.508833922261484,
+        "energy_mj": 1.427478480565371
+      },
+      {
+        "clock_mhz": 900,
+        "achieved_mhz": 900.0,
+        "power_w": 101.554,
+        "cycles": 13897,
+        "time_us": 15.441111111111113,
+        "energy_mj": 1.568106597777778
+      },
+      {
+        "clock_mhz": 700,
+        "achieved_mhz": 700.0,
+        "power_w": 95.5462,
+        "cycles": 13185,
+        "time_us": 18.835714285714285,
+        "energy_mj": 1.7996809242857141
+      },
+      {
+        "clock_mhz": 500,
+        "achieved_mhz": 500.0,
+        "power_w": 88.8031,
+        "cycles": 12828,
+        "time_us": 25.656,
+        "energy_mj": 2.2783323336000003
+      },
+      {
+        "clock_mhz": 300,
+        "achieved_mhz": 300.0,
+        "power_w": 81.0822,
+        "cycles": 12803,
+        "time_us": 42.67666666666666,
+        "energy_mj": 3.460318022
+      }
+    ]
+  }
+}

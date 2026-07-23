@@ -1,0 +1,69 @@
+{
+  "configs": [
+    "128,8,1500",
+    "128,8,4000",
+    "256,8,1500",
+    "256,8,4000"
+  ],
+  "clocks": [
+    1410
+  ],
+  "rows": [
+    {
+      "N": 128,
+      "comm_blocks": 8,
+      "comm_iters": 1500,
+      "clock_mhz": 1410,
+      "gemm_cyc": 14854,
+      "comm_cyc": 39298,
+      "serial_cyc": 54152,
+      "concurrent_cyc": 39280,
+      "saved_pct": 27.463436253508643,
+      "overlap_eff_pct": 100.12117948027468,
+      "combined_power_w": 76.6045,
+      "latency_us": 27.858156028368793
+    },
+    {
+      "N": 128,
+      "comm_blocks": 8,
+      "comm_iters": 4000,
+      "clock_mhz": 1410,
+      "gemm_cyc": 14854,
+      "comm_cyc": 95061,
+      "serial_cyc": 109915,
+      "concurrent_cyc": 95068,
+      "saved_pct": 13.50771050357094,
+      "overlap_eff_pct": 99.95287464655985,
+      "combined_power_w": 76.6045,
+      "latency_us": 67.42411347517731
+    },
+    {
+      "N": 256,
+      "comm_blocks": 8,
+      "comm_iters": 1500,
+      "clock_mhz": 1410,
+      "gemm_cyc": 32422,
+      "comm_cyc": 39332,
+      "serial_cyc": 71754,
+      "concurrent_cyc": 39285,
+      "saved_pct": 45.25043899991638,
+      "overlap_eff_pct": 100.14496329652704,
+      "combined_power_w": 99.543,
+      "latency_us": 27.861702127659573
+    },
+    {
+      "N": 256,
+      "comm_blocks": 8,
+      "comm_iters": 4000,
+      "clock_mhz": 1410,
+      "gemm_cyc": 32422,
+      "comm_cyc": 95130,
+      "serial_cyc": 127552,
+      "concurrent_cyc": 95140,
+      "saved_pct": 25.410812844957352,
+      "overlap_eff_pct": 99.96915674541978,
+      "combined_power_w": 99.543,
+      "latency_us": 67.47517730496453
+    }
+  ]
+}

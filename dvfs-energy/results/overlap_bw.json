@@ -1,0 +1,24 @@
+{
+  "configs": [
+    "384,16,600"
+  ],
+  "clocks": [
+    1410
+  ],
+  "rows": [
+    {
+      "N": 384,
+      "comm_blocks": 16,
+      "comm_iters": 600,
+      "clock_mhz": 1410,
+      "gemm_cyc": 52294,
+      "comm_cyc": 360901,
+      "serial_cyc": 413195,
+      "concurrent_cyc": 376538,
+      "saved_pct": 8.871598155834413,
+      "overlap_eff_pct": 70.09790798179523,
+      "combined_power_w": 135.002,
+      "latency_us": 267.0482269503546
+    }
+  ]
+}

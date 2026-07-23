@@ -1,0 +1,15 @@
+# Regenerable artifacts — never commit (traces are GB-scale; bin/ is rebuilt).
+trace_*/
+bin/
+runs/
+__pycache__/
+*.pyc
+*.npz
+.venv/
+
+# Per-run outputs GPGPU-Sim / AccelWattch drop into the config dir (overwritten each run).
+config_*/accelwattch_power_report.log
+config_*/gpgpu_inst_stats.txt
+config_*/checkpoint_files/
+
+# NOTE: results/*.json and results/*.png ARE tracked (the figures + data are the deliverable).

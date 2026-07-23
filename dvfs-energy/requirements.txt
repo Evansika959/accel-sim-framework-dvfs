@@ -1,0 +1,4 @@
+# Python deps for the DVFS sweep/analysis + plotting scripts.
+# (The simulator itself is C++ — built from the fork root; see README.)
+numpy>=1.24
+matplotlib>=3.7

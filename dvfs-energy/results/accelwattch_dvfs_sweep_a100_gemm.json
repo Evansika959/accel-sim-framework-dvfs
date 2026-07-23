@@ -1,0 +1,65 @@
+{
+  "dram_mhz": 1512.0,
+  "clocks_mhz": [
+    1410,
+    1200,
+    900,
+    700,
+    500,
+    300
+  ],
+  "tag": "a100_gemm",
+  "config": "a100_gemm timing + GV100 AccelWattch XML (SASS SIM)",
+  "results": {
+    "_Z5sgemmPKfS0_Pfi": [
+      {
+        "clock_mhz": 1410,
+        "achieved_mhz": 1410.0,
+        "power_w": 95.6826,
+        "cycles": 31434,
+        "time_us": 22.293617021276596,
+        "energy_mj": 2.13311124
+      },
+      {
+        "clock_mhz": 1200,
+        "achieved_mhz": 1200.0,
+        "power_w": 91.3419,
+        "cycles": 31010,
+        "time_us": 25.84166666666667,
+        "energy_mj": 2.3604269325000002
+      },
+      {
+        "clock_mhz": 900,
+        "achieved_mhz": 900.0,
+        "power_w": 83.8334,
+        "cycles": 33235,
+        "time_us": 36.92777777777778,
+        "energy_mj": 3.0957811655555556
+      },
+      {
+        "clock_mhz": 700,
+        "achieved_mhz": 700.0,
+        "power_w": 80.8987,
+        "cycles": 31532,
+        "time_us": 45.04571428571429,
+        "energy_mj": 3.644139726285715
+      },
+      {
+        "clock_mhz": 500,
+        "achieved_mhz": 500.0,
+        "power_w": 77.4491,
+        "cycles": 30090,
+        "time_us": 60.18,
+        "energy_mj": 4.660886838000001
+      },
+      {
+        "clock_mhz": 300,
+        "achieved_mhz": 300.0,
+        "power_w": 73.3953,
+        "cycles": 29949,
+        "time_us": 99.83,
+        "energy_mj": 7.3270527990000005
+      }
+    ]
+  }
+}
